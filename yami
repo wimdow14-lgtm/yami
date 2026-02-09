@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Para Yami 💖</title>
+<style>
+    body {
+        margin: 0;
+        font-family: 'Segoe UI', sans-serif;
+        background: linear-gradient(to bottom, #ffd6e8, #ffeef5);
+        text-align: center;
+        color: #4a2c40;
+    }
+
+    header {
+        padding: 40px 20px;
+    }
+
+    h1 {
+        font-size: 2.8rem;
+        color: #d63384;
+    }
+
+    .heart {
+        font-size: 70px;
+        animation: latido 1s infinite;
+    }
+
+    @keyframes latido {
+        0%,100% { transform: scale(1); }
+        50% { transform: scale(1.2); }
+    }
+
+    .card {
+        background: white;
+        margin: 20px auto;
+        padding: 25px;
+        max-width: 600px;
+        border-radius: 20px;
+        box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    }
+
+    p {
+        font-size: 1.2rem;
+        line-height: 1.6;
+    }
+
+    button {
+        margin-top: 20px;
+        padding: 12px 20px;
+        border: none;
+        border-radius: 25px;
+        background: #ff4d88;
+        color: white;
+        font-size: 1rem;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+    button:hover {
+        background: #e6005c;
+    }
+
+    footer {
+        margin-top: 40px;
+        padding: 15px;
+        font-size: 0.9rem;
+        color: #6d4c5b;
+    }
+</style>
+</head>
+<body>
+
+<header>
+    <h1>Para Yami 💖</h1>
+    <div class="heart">❤️</div>
+</header>
+
+<div class="card">
+    <p>
+        No sé exactamente en qué punto estamos…  
+        pero sí sé algo con seguridad:  
+        conocerte fue algo bonito que no cambiaría por nada.
+    </p>
+
+    <p>
+        Tal vez somos amigos, tal vez fuimos algo más,  
+        pero lo que compartimos fue real, sincero  
+        y siempre va a tener un lugar especial en mí.
+    </p>
+
+    <p>
+        Gracias por tu risa, tu forma de ser  
+        y por los momentos que vivimos.  
+        Eres alguien que vale muchísimo 💫
+    </p>
+
+    <button onclick="mostrarMensaje()">Presiona aquí</button>
+    <p id="sorpresa" style="display:none; margin-top:15px; color:#d63384; font-weight:bold;">
+        Pase lo que pase, siempre voy a desearte cosas bonitas 💕
+    </p>
+</div>
+
+<footer>
+    Con cariño, alguien que te aprecia de verdad ✨
+</footer>
+
+<script>
+function mostrarMensaje() {
+    document.getElementById("sorpresa").style.display = "block";
+}
+</script>
+
+</body>
+</html>
