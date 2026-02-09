@@ -82,20 +82,12 @@
         No sé exactamente en qué punto estamos…  
         pero sí sé algo con seguridad:  
         conocerte fue algo bonito que no cambiaría por nada.
-    </p>
-
+    
     <p>
-        Tal vez somos amigos, tal vez fuimos algo más,  
-        pero lo que compartimos fue real, sincero  
-        y siempre va a tener un lugar especial en mí.
-    </p>
-
-    <p>
-        Gracias por tu risa, tu forma de ser  
-        y por los momentos que vivimos.  
+        Aunque reniegas mucho, me divierto contigo,
+        ya sea jugando free roblox etc 
         Eres alguien que vale muchísimo 💫
-    </p>
-
+    <p>
     <button onclick="mostrarMensaje()">Presiona aquí</button>
     <p id="sorpresa" style="display:none; margin-top:15px; color:#d63384; font-weight:bold;">
         Pase lo que pase, siempre voy a desearte cosas bonitas 💕
